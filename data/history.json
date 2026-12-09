@@ -3285,6 +3285,13 @@
         "rare": 570,
         "super_rare": null,
         "unique": null
+      },
+      {
+        "timestamp": "2026-12-09T19:58:16.625Z",
+        "limited": null,
+        "rare": 470,
+        "super_rare": null,
+        "unique": null
       }
     ]
   },
@@ -6570,6 +6577,13 @@
       },
       {
         "timestamp": "2026-12-09T03:14:00.112Z",
+        "limited": null,
+        "rare": null,
+        "super_rare": null,
+        "unique": null
+      },
+      {
+        "timestamp": "2026-12-09T19:58:16.625Z",
         "limited": null,
         "rare": null,
         "super_rare": null,
@@ -9860,6 +9874,13 @@
       {
         "timestamp": "2026-12-09T03:14:00.112Z",
         "limited": 114,
+        "rare": 350,
+        "super_rare": null,
+        "unique": null
+      },
+      {
+        "timestamp": "2026-12-09T19:58:16.625Z",
+        "limited": 110,
         "rare": 350,
         "super_rare": null,
         "unique": null
